@@ -1,0 +1,183 @@
+<html lang="es">
+    <head>
+        <meta charset="=UTF-8">
+        <title>Aprender a Cocinar Facilmente</title>
+        <link rel="stylesheet" href="estilos.css">
+    </head>
+    <body>
+
+
+        <header class="navbar">
+            <div class="buscador">
+                <img src="img/lupa.jpeg" alt="Buscar" class="icono-buscar">
+            </div>
+
+            <nav>
+                <ul class="menu">
+                    <li><a href="#">Inicio</a></li>
+                    <li><a href="#">Recetas</a></li>
+                    <li><a href="#">Consejos</a></li>
+                    <li><a href="#">Contacto</a></li>
+                </ul>
+            </nav>
+        </header>
+        <section class="hero">
+            <div class="hero-contenido">
+
+                <h1>Aprende a Cocinar Fácilmente</h1>
+                <p>Descubre recetas sencillas y deliciosas paso a paso</p>
+            </div>
+        </section>
+        <section class="categorias">
+
+            <a href="desayunos.html" class="categoria">
+                <img src="img/fondo-desayuno.jpeg" alt="Desayunos">
+                <p>Desayunos</p>
+            </a>
+
+            <a href="comidas.html" class="categoria">
+                <img src="img/fon-comida.jpeg" alt="Comidas">
+                <p>Comidas</p>
+            </a>
+
+            <a href="cenas.html" class="categoria">
+                <img src="img/fondo-cena.jpeg" alt="Cenas">
+                <p>Cenas</p>
+            </a>
+
+            <a href="saludables.html" class="categoria">
+                <img src="img/fondo-saludable.jpeg" alt="Saludables">
+                <p>Saludables</p>
+            </a>
+
+        </section>
+
+        <section class="categorias">
+
+            <a href="sopas.html" class="categoria">
+                <img src="img/fondo-sopa.jpeg" alt="Sopas">
+                <p>Sopas</p>
+            </a>
+
+            <a href="bebida.html" class="categoria">
+                <img src="img/fondo-bebidas.jpeg" alt="Bebidas">
+                <p>Bebidas</p>
+            </a>
+
+            <a href="postres.html" class="categoria">
+                <img src="img/fondo-postres.jpeg" alt="Postres">
+                <p>Postres</p>
+            </a>
+
+            <a href="economico.html" class="categoria">
+                <img src="img/fondo-economico.jpeg" alt="Economicas">
+                <p>Economicas</p>
+            </a>
+
+        </section>
+
+        <section class="paises">
+            <h2 class="titulo-seccion">Países</h2>
+            <div class="contenedor-paises">
+                <section class="categorias">
+
+                    <a href="mexicana.html" class="categoria">
+                        <img src="img/fondo-mex.jpeg" alt="Mexicana">
+                        <p>Mexicana</p>
+                    </a>
+
+                    <a href="italiana.html" class="categoria">
+                        <img src="img/fondo-italiana.jpeg" alt="Italiana">
+                        <p>Italiana</p>
+                    </a>
+
+                    <a href="francesa.html" class="categoria">
+                        <img src="img/fondo-frances.jpeg" alt="Francesa">
+                        <p>Francesa</p>
+                    </a>
+
+                    <a href="China.html" class="categoria">
+                        <img src="img/fondo-china.jpeg" alt="China">
+                        <p>China</p>
+                    </a>
+
+                </section>
+
+                <section class="recomendado">
+                    <h2 class="titulo-seccion">Comida recomendada</h2>
+
+                    <div class="recomendado-contenido">
+
+                        <!-- IZQUIERDA: slider -->
+                        <div class="slider">
+                            <a href="platillo1.html" class="slide activo">
+                                <img src="img/fondo-desayuno.jpeg" alt="Platillo 1">
+                                <p>Huevos al gusto</p>
+                            </a>
+
+                            <a href="platillo2.html" class="slide">
+                                <img src="img/fondo-comida.jpeg" alt="Platillo 2">
+                                <p>Pasta cremosa</p>
+                            </a>
+
+                            <a href="platillo3.html" class="slide">
+                                <img src="img/fondo-cena.jpeg" alt="Platillo 3">
+                                <p>Cena ligera</p>
+                            </a>
+                        </div>
+
+                        <div class="consejos">
+                            <h3>Consejos de Cocina</h3>
+
+                            <a href="consejo1.html" class="item-consejo">
+                                <span>Cómo cortar vegetales correctamente</span>
+                                <span class="flecha">›</span>
+                            </a>
+
+                            <a href="consejo2.html" class="item-consejo">
+                                <span>Errores comunes en la cocina</span>
+                                <span class="flecha">›</span>
+                            </a>
+
+                            <a href="consejo3.html" class="item-consejo">
+                                <span>Sustitutos de ingredientes básicos</span>
+                                <span class="flecha">›</span>
+                            </a>
+                        </div>
+
+
+                    </div>
+                </section>
+
+                <!-- Modal Desayunos -->
+                <div id="modal-desayunos" class="modal">
+                    <div class="modal-contenido">
+                        <span class="cerrar" id="cerrar-desayunos">&times;</span>
+
+                        <h2>Desayunos</h2>
+
+                        <div class="lista-recetas">
+                            <div class="receta">
+                                <img src="img/fondo-desayuno.jpeg" alt="Huevos">
+                                <p>Huevos al gusto</p>
+                            </div>
+
+                            <div class="receta">
+                                <img src="img/fondo-desayuno.jpeg" alt="Hotcakes">
+                                <p>Hotcakes</p>
+                            </div>
+
+                            <div class="receta">
+                                <img src="img/fondo-desayuno.jpeg" alt="Omelette">
+                                <p>Omelette</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+                <script src="slider.js"></script>
+                </body>
+                </html>

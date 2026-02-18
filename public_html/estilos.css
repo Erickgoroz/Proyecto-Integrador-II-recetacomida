@@ -1,0 +1,425 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Barra superior */
+.navbar {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 40px;
+    background-color: #ffffff;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+/* Buscador */
+.buscador {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border: 1px solid #ccc;
+    padding: 6px 12px;
+    border-radius: 20px;
+    background-color: #fff;
+}
+
+.buscador input {
+    border: none;
+    outline: none;
+    font-size: 14px;
+}
+
+.icono-buscar {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+}
+.icono-buscar:hover {
+    opacity: 0.7;
+}
+
+
+/* Texto Inicio (logo) */
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #111;
+}
+
+/* Menú */
+.menu {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+/* Links */
+.menu a {
+    text-decoration: none;
+    color: #333;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+/* Hover */
+.menu a:hover {
+    color: #000;
+    font-weight: bold;
+}
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.hero {
+  height: 90vh;
+  background-image: url("img/fondo-comida.jpeg");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.45);
+}
+
+.hero-contenido {
+  position: relative;
+  color: white;
+  text-align: center;
+  top: 50%;
+  transform: translateY(-50%);
+  padding: 20px;
+}
+
+.hero-contenido h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.hero-contenido p {
+  font-size: 1.2rem;
+  margin-bottom: 25px;
+}
+
+/* Sección categorías */
+.categorias {
+    margin-top: 80px;
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 50px 40px;
+    background-color: #f5f5f5;
+}
+
+.categoria {
+    text-decoration: none; /* quita subrayado */
+    color: black;          /* color negro */
+}
+
+/*No pone en morado cuando regresa*/
+.categoria:visited {
+    color: black;
+}
+
+/* Tarjeta individual */
+.categoria {
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    width: 220px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.categoria img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+}
+
+.categoria p {
+    padding: 15px;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+/* Efecto hover (solo visual) */
+.categoria:hover {
+    transform: translateY(-5px);
+}
+
+.categorias + .categorias {
+  margin-top: 60px;
+}
+.titulo-seccion {
+    width: 100%;
+    text-align: center;
+    font-size: 32px;
+    font-weight: bold;
+    margin: 60px 0 30px;
+    color: #222;
+}
+.recomendado {
+    padding: 60px 40px;
+    background-color: #ffffff;
+}
+
+.slider {
+    position: relative;
+    width: 50%;          /* ocupa la mitad */
+    margin-left: 0;      /* pegado a la izquierda */
+    margin-right: auto;  /* empuja lo demás */
+    overflow: hidden;
+}
+
+.slide {
+    display: none;
+    text-decoration: none;
+    color: #000;
+    text-align: center;
+}
+
+.slide img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.slide p {
+    margin-top: 15px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.slide.activo {
+    display: block;
+    animation: mover 0.6s ease-in-out;
+}
+
+@keyframes mover {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+.recomendado .titulo-seccion {
+    width: 50%;
+    text-align: left;
+    margin-left: 0;
+}
+
+/* Ajuste fino: título de Comida recomendada */
+.recomendado .titulo-seccion {
+    width: 100%;
+    text-align: left;
+    margin-left: 180px; /* mismo margen que el slider */
+}
+/* Contenedor doble: recomendado + consejos */
+.recomendado-contenido {
+    display: flex;
+    gap: 40px;
+    padding: 0 40px;
+}
+
+/* Ajuste del slider dentro del layout */
+.recomendado-contenido .slider {
+    width: 50%;
+    margin: 0;
+}
+
+/* Recuadro de consejos */
+.consejos {
+    width: 50%;
+    background-color: #f8f8f8;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.consejos h3 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.consejos ul {
+    list-style: none;
+}
+
+.consejos li {
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+
+
+/* Modal general */
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.6);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+/* Caja del modal */
+.modal-contenido {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    width: 80%;
+    max-width: 900px;
+    position: relative;
+}
+
+/* Botón cerrar */
+.cerrar {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+/* Recetas dentro */
+.lista-recetas {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.receta {
+    width: 200px;
+    text-align: center;
+}
+
+.receta img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+/* Tarjeta consejos estilo app */
+.consejos {
+    width: 50%;
+    background: #ffffff;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.consejos h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+/* Cada consejo */
+.item-consejo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5px;
+    text-decoration: none;
+    color: #000;
+    border-top: 1px solid #eee;
+    font-size: 16px;
+}
+
+/* Flecha */
+.flecha {
+    font-size: 22px;
+}
+
+/* Efecto al pasar mouse */
+.item-consejo:hover {
+    background-color: #f7f7f7;
+    border-radius: 8px;
+}
+
+/*Recuadro de Desayunos*/
+/* Página de recetas */
+.pagina-recetas {
+    padding: 40px 60px;
+}
+
+/* Título */
+.pagina-recetas h1 {
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+/* Cuadrícula */
+.grid-recetas {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+/* Tarjeta */
+.card-receta {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    text-align: center;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.card-receta:hover {
+    transform: translateY(-5px);
+}
+
+.card-receta img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.card-receta p {
+    padding: 12px;
+    font-weight: bold;
+}
+
+/* Fondo página mexicana */
+body.fondo-mexicana {
+    background-image: url("img_mexicana/fondo_comida_mexicana.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/*resalta los recuadros del fondo mexicano */
+
+body.fondo-mexicana .pagina-recetas {
+    background: rgba(255,255,255,0.9);
+    padding: 30px;
+    border-radius: 15px;
+    margin: 30px;
+}
